@@ -1,0 +1,29 @@
+# Robots.txt — Aurevia Odontologia & Estética (Maringá - PR)
+# Explicitly welcoming traditional search engines and AI / GEO answer engines
+
+User-agent: *
+Allow: /
+
+# AI & Generative Search Crawlers (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://aureviaodontologia.com.br/sitemap.xml
